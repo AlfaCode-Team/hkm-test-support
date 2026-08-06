@@ -1,0 +1,26 @@
+{
+    "name": "alfacode-team/hkm-test-support",
+    "description": "Shared PHPUnit test doubles for HKM Kernel plugins.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hkm-kernel", "testing", "php"],
+    "require": {
+        "php": ">=8.4",
+        "alfacode-team/php-service-platform": "dev-master"
+    },
+    "repositories": [
+        { "type": "vcs", "url": "https://github.com/AlfaCode-Team/hkm-kernel" },
+        { "type": "vcs", "url": "https://github.com/AlfaCode-Team/http" },
+        { "type": "vcs", "url": "https://github.com/AlfaCode-Team/php-io-cli" },
+        { "type": "vcs", "url": "https://github.com/AlfaCode-Team/Let-Migrate" },
+        { "type": "vcs", "url": "https://github.com/hakrichTech/bindIt" },
+        { "type": "vcs", "url": "https://github.com/hakrichTech/type-alias" }
+    ],
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Tests\\Unit\\Plugins\\": "src/"
+        }
+    }
+}
